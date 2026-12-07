@@ -1,0 +1,6 @@
+project: savantenvs/jemalloc
+target: arenas
+cmds:
+  - cmd: /mayhem/fuzz_arenas
+    libfuzzer: true
+    timeout: 10

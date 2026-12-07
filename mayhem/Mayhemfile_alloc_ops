@@ -1,0 +1,6 @@
+project: savantenvs/jemalloc
+target: alloc-ops
+cmds:
+  - cmd: /mayhem/fuzz_alloc_ops
+    libfuzzer: true
+    timeout: 10

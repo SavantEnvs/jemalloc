@@ -1,0 +1,1 @@
+narenas:3,tcache_max:1024,dirty_decay_ms:0,muzzy_decay_ms:0,slab_sizes:1-4096:17|100-200:1,bin_shards:1-160:16,junk:true,zero_realloc:free
