@@ -1,0 +1,6 @@
+project: savantenvs/jemalloc
+target: hpa-ops
+cmds:
+  - cmd: /mayhem/fuzz_hpa_ops
+    libfuzzer: true
+    timeout: 10

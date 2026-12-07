@@ -1,0 +1,9 @@
+project: savantenvs/jemalloc
+target: malloc-conf
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/malloc-conf/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_malloc_conf @@
+    afl: true
+    timeout: 10

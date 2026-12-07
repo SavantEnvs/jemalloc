@@ -1,0 +1,1 @@
+hpa:true,hpa_dirty_mult:0.25,hpa_hugification_threshold_ratio:0.9,hpa_min_purge_interval_ms:0

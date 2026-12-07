@@ -1,0 +1,9 @@
+project: savantenvs/jemalloc
+target: stats-print
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/stats-print/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_stats_print
+    libfuzzer: true
+    timeout: 10
